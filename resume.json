@@ -1,0 +1,10 @@
+{
+    "name": "Sri",
+    "branch": "CSE",
+    "cgpa": 8.5,
+    "skills": [
+        "Python",
+        "SQL",
+        "AI"
+    ]
+}
