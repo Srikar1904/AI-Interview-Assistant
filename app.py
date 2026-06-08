@@ -30,3 +30,9 @@ if st.button("Generate Resume Summary"):
 
     for skill in skills_list:
         st.write("-", skill.strip())
+#New file_upload feature
+uploaded_file = st.file_uploader("Upload your resume (PDF or DOCX)", type=["pdf", "docx"])
+if uploaded_file is not None:
+    st.write("File uploaded successfully!")
+    st.write("Filename:", uploaded_file.name)
+    
